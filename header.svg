@@ -1,0 +1,30 @@
+<svg width="900" height="210" viewBox="0 0 900 210" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tokyo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27" />
+      <stop offset="55%" stop-color="#24283b" />
+      <stop offset="100%" stop-color="#414868" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 40px;
+        font-weight: 700;
+        fill: #7aa2f7;
+        letter-spacing: -0.5px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        fill: #a9b1d6;
+        letter-spacing: 0.3px;
+      }
+    </style>
+  </defs>
+
+  <path d="M0,0 L900,0 L900,155 C680,215 520,130 300,175 C160,202 60,185 0,165 Z" fill="url(#tokyo-bg)" />
+
+  <text x="450" y="88" text-anchor="middle" class="title">Alejandro López</text>
+  <text x="450" y="126" text-anchor="middle" class="subtitle">Backend &amp; Full Stack Engineer  |  Distributed Systems &amp; AI Workflows</text>
+</svg>
