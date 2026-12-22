@@ -1,0 +1,22 @@
+name: GitHub Profile Summary Cards
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Se actualiza todos los días a las 6:00 UTC
+  workflow_dispatch:    # Te permite ejecutarlo manualmente cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Generate Tokyo Night Cards
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        with:
+          THEME: tokyonight
