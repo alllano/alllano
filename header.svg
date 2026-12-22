@@ -26,5 +26,5 @@
   <path d="M0,0 L900,0 L900,155 C680,215 520,130 300,175 C160,202 60,185 0,165 Z" fill="url(#tokyo-bg)" />
 
   <text x="450" y="88" text-anchor="middle" class="title">Alejandro López</text>
-  <text x="450" y="126" text-anchor="middle" class="subtitle">Backend &amp; Full Stack Engineer  |  Distributed Systems &amp; AI Workflows</text>
+  <text x="450" y="126" text-anchor="middle" class="subtitle">Backend &amp; Full-Stack Engineer  ·  Distributed Systems &amp; AI Workflows</text>
 </svg>
