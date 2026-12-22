@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:414868&height=215&section=header&text=Alejandro%20L%C3%B3pez&fontSize=42&fontColor=7aa2f7&desc=Backend%20%26%20Full%20Stack%20Engineer%20%7C%20Distributed%20Systems%20%26%20AI%20Workflows&descSize=16&descColor=a9b1d6&descAlignY=64&animation=fadeIn" alt="Alejandro López Header" />
+  <img src="./header.svg" alt="Alejandro López Header" />
 </p>
 
 <p align="center">
